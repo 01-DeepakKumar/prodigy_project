@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Deepak Kumar | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">Deepak Kumar</div>
+      <ul class="nav-links">
+        <li><a href="#" onclick="showSection('home')">Home</a></li>
+        <li><a href="#" onclick="showSection('about')">About</a></li>
+        <li><a href="#" onclick="showSection('projects')">Projects</a></li>
+        <li><a href="#" onclick="showSection('contact')">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="content-section">
+      <h1>Hello, I'm Deepak Kumar</h1>
+      <p>Web Developer | C++ Enthusiast | Tech Explorer</p>
+    </section>
+
+    <section id="about" class="content-section hidden">
+      <h2>About Me</h2>
+      <p>I am a passionate web developer skilled in HTML, CSS, JavaScript, and C++. I enjoy creating intuitive user experiences and solving technical problems creatively.</p>
+      <p>Currently exploring projects in full-stack development, APIs, and UI/UX design.</p>
+    </section>
+
+    <section id="projects" class="content-section hidden">
+      <h2>Projects</h2>
+      <ul>
+        <li>
+          <strong>Flipkart UI Simulation (C++):</strong>
+          Developed a console-based simulation of Flipkart's shopping interface using C++. It features product listings, cart management, and checkout flow, all via terminal.
+        </li>
+        <li>
+          <strong>Weather App:</strong>
+          A responsive web app that fetches and displays live weather data using the OpenWeatherMap API.
+        </li>
+        <li>
+          <strong>Blockchain Certificate Verifier:</strong>
+          Built a decentralized system for verifying academic certificates using Ethereum smart contracts and IPFS.
+        </li>
+        <li>
+          <strong>Tic Tac Toe AI:</strong>
+          Implemented Human vs AI and AI vs AI game logic using the Minimax algorithm in JavaScript.
+        </li>
+      </ul>
+    </section>
+
+    <section id="contact" class="content-section hidden">
+      <h2>Contact Me</h2>
+      <p>Email: <a href="mailto:your.email@example.com">your.email@example.com</a></p>
+      <p>GitHub: <a href="https://github.com/yourusername" target="_blank">github.com/yourusername</a></p>
+      <p>LinkedIn: <a href="https://linkedin.com/in/yourusername" target="_blank">linkedin.com/in/yourusername</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Deepak Kumar</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
